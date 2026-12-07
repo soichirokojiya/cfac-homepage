@@ -13,6 +13,11 @@ import { COLUMNS, categoryOf } from "../content/columns";
 
 const NEWS = [
   {
+    date: "2026.12.07",
+    title: "キリストAI「じーざす」の仕組みで、企業・団体ごとのLINEのAI相談室を構築する法人向けサービスを開始",
+    url: "https://cfac.co.jp/ai-soudan-room",
+  },
+  {
     date: "2026.11.26",
     title: "電話占いの料金・初回特典・後払いを、各社の公式情報で比べられるサイト「フォナクル」を公開",
     url: "https://phonacle.jp/",

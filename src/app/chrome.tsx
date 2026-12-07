@@ -112,6 +112,7 @@ const MENU = [
   { en: "News", ja: "ニュース", href: "#news" },
   { en: "About", ja: "会社概要", href: "#about" },
   { en: "Domains", ja: "保有ドメイン", href: "#domains" },
+  { en: "Business", ja: "法人向けAI相談室", href: "/ai-soudan-room" },
   { en: "Contact", ja: "お問い合わせ", href: "#contact" },
   { en: "Declaration", ja: "消費者志向自主宣言", href: "/consumer-oriented" },
 ];
