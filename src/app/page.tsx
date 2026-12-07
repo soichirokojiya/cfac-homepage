@@ -102,6 +102,7 @@ const COMPANY: { label: string; value: string; href?: string; linkText?: string;
   { label: "営業時間", value: "平日 10:00～18:00" },
   { label: "事業内容", value: "AIを活用したプロダクトの開発・運営" },
   { label: "顧問弁護士", value: "弁護士 原内 直哉（", linkText: "インテンス法律事務所", href: "https://intense.law/", after: "）" },
+  { label: "消費者志向自主宣言", value: "", linkText: "消費者志向自主宣言を読む", href: "/consumer-oriented" },
 ];
 
 /* ------------------------------------------------------------------ */
@@ -337,7 +338,7 @@ export default function Home() {
             <p className="cf-about-lead">人間関係の悩み、お金の悩み、会社・組織運営の悩みなど、人々の悩みをネットサービスで解決することを主眼に、AIを使ったプロダクトを開発・運営している会社です。困っている人が正しい情報や相談先にたどり着きにくい領域で、比較サイト・データベース・AIサービスを企画から運営まで一貫して手がけています。</p>
             <dl className="cf-facts">
               {COMPANY.map((c) => (
-                <div key={c.label}><dt>{c.label}</dt><dd>{c.value}{c.href && <a href={c.href} target="_blank" rel="noopener noreferrer">{c.linkText}</a>}{c.after}</dd></div>
+                <div key={c.label}><dt>{c.label}</dt><dd>{c.value}{c.href && (c.href.startsWith("/") ? <a href={c.href}>{c.linkText}</a> : <a href={c.href} target="_blank" rel="noopener noreferrer">{c.linkText}</a>)}{c.after}</dd></div>
               ))}
             </dl>
           </div>

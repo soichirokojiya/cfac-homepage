@@ -113,6 +113,7 @@ const MENU = [
   { en: "About", ja: "会社概要", href: "#about" },
   { en: "Domains", ja: "保有ドメイン", href: "#domains" },
   { en: "Contact", ja: "お問い合わせ", href: "#contact" },
+  { en: "Declaration", ja: "消費者志向自主宣言", href: "/consumer-oriented" },
 ];
 
 /** home=false のとき(下層ページ)はアンカーを TOP へ向ける */
@@ -202,7 +203,7 @@ export function SiteFooter({ home = false }: { home?: boolean }) {
           <span>COMMON FUTURE</span>
         </a>
         <nav className="cf-footer-nav" aria-label="フッター">
-          {MENU.filter((m) => m.href !== "#domains").map((m) => <a key={m.href} href={menuHref(m.href, home)}><b>{m.en}</b><span>{m.ja}</span></a>)}
+          {MENU.filter((m) => m.href !== "#domains" && m.href !== "/consumer-oriented").map((m) => <a key={m.href} href={menuHref(m.href, home)}><b>{m.en}</b><span>{m.ja}</span></a>)}
         </nav>
       </div>
       <ul className="cf-footer-products">
