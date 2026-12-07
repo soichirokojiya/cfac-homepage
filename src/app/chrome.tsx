@@ -211,7 +211,10 @@ export function SiteFooter({ home = false }: { home?: boolean }) {
         {PRODUCTS.map((p) => <li key={p.key}><a href={p.url} target="_blank" rel="noopener noreferrer">{p.anchor}</a></li>)}
       </ul>
       <div className="cf-footer-bottom">
-        <p>&copy; 2026 Common Future &amp; Co. 株式会社 / 神奈川県逗子市小坪6-6-46</p>
+        <div>
+          <p>&copy; 2026 Common Future &amp; Co. 株式会社 / 神奈川県逗子市小坪6-6-46</p>
+          <p>顧問弁護士：弁護士 原内 直哉（<a href="https://intense.law/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">インテンス法律事務所</a>）</p>
+        </div>
         <nav aria-label="規約"><a href="/privacy">Privacy Policy</a><a href="/terms">利用規約</a><a href="/tokushoho">特商法表記</a><a href="/consumer-oriented">消費者志向自主宣言</a><a href="/sdgs">SDGsの取り組み</a></nav>
       </div>
     </footer>
