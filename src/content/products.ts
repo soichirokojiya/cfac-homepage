@@ -121,34 +121,6 @@ export const PRODUCTS: Product[] = [
     domain: "jesusai.jp",
     anchor: "LINEで相談できるキリストAI「じーざすAI」",
   },
-  {
-    // 2026-11-05 ユーザー指示: タロットノア(tarot-noa.jp、運営 Common Future & Co.)を追加
-    key: "tarot-noa",
-    problem: "「気持ちが絡まって、自分でも整理できない」",
-    logo: "/logos/tarot-noa.svg",
-    title: "タロットノア",
-    category: "AI Service",
-    subtitle: "気持ちを整理するAIタロット",
-    description:
-      "78枚のカードから自分で選び、いまの気持ちを静かな言葉で読み解きます。未来を言い当てるのではなく、絡まった心をほどくための時間をつくるサービスです。",
-    url: "https://tarot-noa.jp/",
-    domain: "tarot-noa.jp",
-    anchor: "気持ちを整理するAIタロット「タロットノア」",
-  },
-  {
-    // 2026-11-26 ユーザー指示: フォナクル(phonacle.jp、運営 Common Future & Co.)を運営サービスに追加
-    key: "phonacle",
-    problem: "「電話占いを使ってみたいけど、料金や仕組みがよく分からない」",
-    logo: "/logos/phonacle.png",
-    title: "フォナクル",
-    category: "Comparison Media",
-    subtitle: "電話占いの料金・初回特典 比較サイト",
-    description:
-      "電話占い20社の1分あたりの料金、初回特典で無料で話せる時間、後払いの有無、運営会社を、各社の公式サイトで確かめた内容だけで比べられます。",
-    url: "https://phonacle.jp/",
-    domain: "phonacle.jp",
-    anchor: "電話占いの比較サイト「フォナクル」",
-  },
 ];
 
 export const COLORS = ["#1f3dff", "#ff4b12", "#00c35a", "#e2ff1c", "#ff8ad2", "#6fd1ff", "#ffc21a", "#9b6bff"];

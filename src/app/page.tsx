@@ -18,19 +18,9 @@ const NEWS = [
     url: "https://cfac.co.jp/ai-soudan-room",
   },
   {
-    date: "2026.11.26",
-    title: "電話占いの料金・初回特典・後払いを、各社の公式情報で比べられるサイト「フォナクル」を公開",
-    url: "https://phonacle.jp/",
-  },
-  {
     date: "2026.11.08",
     title: "電話代行・AI電話、会計ソフト、勤怠管理など、中小企業向けのAI・SaaSを公式情報で比較できるサイト「ビズピタ」を公開",
     url: "https://bizpita.com/",
-  },
-  {
-    date: "2026.11.05",
-    title: "78枚のカードから自分で選び、いまの気持ちを静かに読み解く、気持ちを整理するAIタロット「タロットノア」を公開",
-    url: "https://tarot-noa.jp/",
   },
   {
     date: "2026.10.10",
