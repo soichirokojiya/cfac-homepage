@@ -67,7 +67,6 @@ const NEWS = [
 
 const DOMAINS = [
   "claudecode.tokyo",
-  "facnavi.info",
   "rentalrobo.jp",
   "rentarobo.jp",
   "roborental.jp",
