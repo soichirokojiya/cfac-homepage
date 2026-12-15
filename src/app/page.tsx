@@ -68,7 +68,6 @@ const NEWS = [
 const DOMAINS = [
   "claudecode.tokyo",
   "facnavi.info",
-  "facutto.jp",
   "rentalrobo.jp",
   "rentarobo.jp",
   "roborental.jp",
@@ -81,7 +80,6 @@ const DOMAINS = [
   "robot-rental.info",
   "robot-repair.jp",
   "robot-repair.shop",
-  "sds.tokyo",
   "socochi.com",
 ];
 
