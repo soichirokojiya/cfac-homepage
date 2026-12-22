@@ -47,7 +47,7 @@ const FAQ: FaqItem[] = [
 
 export default function Page() {
   return (
-    <ArticleShell column={column} toc={TOC} related={["bizpita", "secutto"]}>
+    <ArticleShell column={column} toc={TOC} related={["bizpita"]}>
       <p className="cf-lead">
         「電話が鳴るたびに作業が止まる」「請求書と経費精算が月末に溜まる」「勤怠の集計だけで半日かかる」。少人数の会社ほど、ひとりが何役も抱えて、本来の仕事に手が回らなくなります。
       </p>

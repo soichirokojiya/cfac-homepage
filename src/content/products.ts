@@ -83,18 +83,6 @@ export const PRODUCTS: Product[] = [
     anchor: "太陽光発電所の検索と取引データベース「ソーラーディールサーチ」",
   },
   {
-    key: "secutto",
-    problem: "「何から対策すればいいのか、誰に相談すればいいのか分からない」",
-    logo: "/logos/secutto.png",
-    title: "セキュット",
-    category: "Comparison Media",
-    subtitle: "セキュリティ会社の比較・相談サイト",
-    description: "中小企業向けのセキュリティ対策サービスや専門会社を、目的や予算から比較・相談できます。",
-    url: "https://secutto.com/",
-    domain: "secutto.com",
-    anchor: "セキュリティ会社の比較・相談「セキュット」",
-  },
-  {
     key: "first90",
     problem: "「眠っても疲れが取れない。何を信じればいいか分からない」",
     logo: "/logos/first90.svg",
