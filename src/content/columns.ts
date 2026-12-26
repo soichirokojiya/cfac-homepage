@@ -28,6 +28,14 @@ export const COLUMN_AUTHOR = "CFAC編集部";
 export const COLUMNS: Column[] = [
   // 新しい記事を先頭に足す(TOPには先頭5件)
   {
+    slug: "zoka-unten-shikin",
+    category: "money",
+    title: "売上が増えたのにお金がない理由｜増加運転資金とは？計算と備え方",
+    description:
+      "売上が伸びたのに、支払いのお金が足りない。原因は、入金より先に出ていく「増加運転資金」です。足りない額と日にちの出し方を計算例で示し、費用のかからない手から、融資・公庫・ファクタリングの選び方までまとめます。",
+    date: "2026.12.26",
+  },
+  {
     slug: "ningen-kankei",
     category: "relationships",
     title: "人間関係に疲れたときの心の整理法｜ひとりで抱え込まないための考え方と相談先",
@@ -52,7 +60,7 @@ export const COLUMNS: Column[] = [
     description:
       "「今月の支払いが足りない」「売上の入金が先で手元にお金がない」。会社や個人事業のお金の悩みを解決する手段として、公庫融資・保証付き融資・銀行融資・ファクタリング・ビジネスローンの違いと、場面ごとの選び方を解説します。",
     date: "2026.11.08",
-    updated: "2026.11.09",
+    updated: "2026.12.26",
   },
 ];
 

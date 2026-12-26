@@ -300,7 +300,7 @@ section[id] { scroll-margin-top: 80px; }
 .cf-col-toc li a:hover { color: var(--gray); }
 
 .cf-article { max-width: 46em; font-size: 16px; line-height: 2.05; }
-.cf-article p + p, .cf-article p + .cf-list, .cf-article .cf-table + p { margin-top: 1.4em; }
+.cf-article p + p, .cf-article p + .cf-list, .cf-article .cf-table + p, .cf-article .cf-list + p { margin-top: 1.4em; }
 .cf-article .cf-lead { font-weight: 700; font-size: 17px; }
 .cf-article b { font-weight: 700; background: linear-gradient(transparent 62%, var(--lime) 62%); }
 .cf-article a { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
@@ -321,6 +321,12 @@ section[id] { scroll-margin-top: 80px; }
 .cf-table th, .cf-table td { padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .cf-table thead th { border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink); font-size: 12px; color: var(--gray); font-weight: 700; }
 .cf-table tbody th { font-weight: 700; min-width: 9em; }
+@media (max-width: 640px) {
+  .cf-table.fit table { min-width: 0; font-size: 13px; line-height: 1.7; }
+  .cf-table.fit th, .cf-table.fit td { padding: 12px 8px 12px 0; }
+  .cf-table.fit tbody th { min-width: 0; }
+  .cf-table.fit .nw, .cf-table.fit td b { white-space: nowrap; }
+}
 
 .cf-list { list-style: none; margin: 16px 0 0; padding: 0; border-top: 1px solid var(--line); }
 .cf-list li { position: relative; padding: 14px 0 14px 22px; border-bottom: 1px solid var(--line); line-height: 1.9; }
@@ -336,6 +342,11 @@ section[id] { scroll-margin-top: 80px; }
 .cf-faq dd span { color: var(--gray); }
 .cf-summary { padding: 24px 28px; background: var(--soft); border-radius: 16px; font-weight: 700; line-height: 2; }
 .cf-summary + .cf-list { margin-top: 24px; }
+.cf-formula { margin-top: 24px; padding: 18px 24px; border-left: 3px solid var(--ink); background: var(--soft); font-weight: 700; }
+.cf-guide { margin-top: 48px; padding: 26px 28px; border: 1px solid var(--ink); border-radius: 16px; }
+.cf-guide > b { font-size: 17px; color: var(--ink); background: none; }
+.cf-guide > p { margin-top: 10px; }
+.cf-guide > a { display: inline-block; margin-top: 14px; font-weight: 700; }
 .cf-note { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 12px; color: var(--gray); line-height: 1.9; }
 .cf-note p + p { margin-top: 10px; }
 .cf-col-back { text-align: center; padding: clamp(80px, 10vw, 140px) var(--side) clamp(100px, 12vw, 160px); }

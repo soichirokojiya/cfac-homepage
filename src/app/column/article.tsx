@@ -136,22 +136,36 @@ export function H2({ id, num, children }: { id: string; num: number; children: R
   );
 }
 
-export function Table({ head, rows }: { head: string[]; rows: string[][] }) {
+/** fit: スマホでも横に動かさず、画面の幅に収める(セルの文が短い表向け) */
+export function Table({ head, rows, fit }: { head: string[]; rows: React.ReactNode[][]; fit?: boolean }) {
   return (
-    <div className="cf-table">
+    <div className={fit ? "cf-table fit" : "cf-table"}>
       <table>
         <thead>
           <tr>{head.map((h) => <th key={h} scope="col">{h}</th>)}</tr>
         </thead>
         <tbody>
-          {rows.map((r) => (
-            <tr key={r[0]}>
-              {r.map((c, i) => (i === 0 ? <th key={i} scope="row">{c}</th> : <td key={i}>{c}</td>))}
+          {rows.map((r, n) => (
+            <tr key={n}>
+              {r.map((c, i) => (i === 0 ? <th key={i} scope="row">{c}</th> : <td key={i} className={typeof c === "string" && c.length <= 8 ? "nw" : undefined}>{c}</td>))}
             </tr>
           ))}
         </tbody>
       </table>
     </div>
+  );
+}
+
+/** 自社サイトへの案内の枠。リンクの文は記事ごとに変える */
+export function Guide({ title, links, children }: { title: string; links: { href: string; label: string }[]; children: React.ReactNode }) {
+  return (
+    <aside className="cf-guide">
+      <b>{title}</b>
+      <p>{children}</p>
+      {links.map((l) => (
+        <a key={l.href} href={l.href} target="_blank" rel="noopener">{l.label} ↗</a>
+      ))}
+    </aside>
   );
 }
 

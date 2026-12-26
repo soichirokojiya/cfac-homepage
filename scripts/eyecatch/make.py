@@ -32,6 +32,12 @@ CATEGORY = {
 
 ARTICLES = [
     {
+        "slug": "zoka-unten-shikin",
+        "category": "money",
+        "title": ["売上が増えたのに", "お金がない", "理由"],
+        "sub": "増加運転資金の計算と備え方",
+    },
+    {
         "slug": "shikin-chotatsu",
         "category": "money",
         "title": ["会社のお金が", "足りないときの", "資金調達"],
