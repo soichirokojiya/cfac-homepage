@@ -11,6 +11,7 @@ export const COLUMN_CATEGORIES: ColumnCategory[] = [
   { key: "money", en: "Money", ja: "お金の悩み", note: "資金繰り・融資・ファクタリング" },
   { key: "relationships", en: "Relationships", ja: "人間関係の悩み", note: "職場・家族・心の整理" },
   { key: "organization", en: "Organization", ja: "会社組織運営の悩み", note: "人手・道具・仕組みづくり" },
+  { key: "ai", en: "AI at Work", ja: "AI・業務改善", note: "会議・資料作り・社員教育" },
 ];
 
 export type Column = {
@@ -27,6 +28,30 @@ export const COLUMN_AUTHOR = "CFAC編集部";
 
 export const COLUMNS: Column[] = [
   // 新しい記事を先頭に足す(TOPには先頭5件)
+  {
+    slug: "kaigi-rokuon",
+    category: "ai",
+    title: "会議の録音は無断でもいい？許可の取り方とAI議事録の作り方",
+    description:
+      "会議や商談を録音する前に、相手へ何をどう伝えればよいか。対面・オンライン・電話の文例、断られたときの記録の残し方、録音からAIで議事録を作る手順、録音データの消し方までまとめます。",
+    date: "2026.12.26",
+  },
+  {
+    slug: "ai-hajimekata",
+    category: "ai",
+    title: "中小企業のAI導入は何から始める？最初の仕事の選び方と社員への教え方",
+    description:
+      "AIを仕事に入れたいが、何から始めるか決まらない。社員数人の会社に向けて、最初に任せる仕事の選び方、入力してはいけない情報などの社内ルール、社員への教え方を順番にまとめます。",
+    date: "2026.12.26",
+  },
+  {
+    slug: "teiansho-ai",
+    category: "ai",
+    title: "提案書をAIで作る手順｜渡すメモの書き方と、人が直すところ",
+    description:
+      "提案書をAIに頼んでも、どこかで見たような内容になる。原因は、渡す情報の少なさです。先に書く5項目のメモ、構成・文章・スライドの順の頼み方、出す前に人が確かめるところを、架空の会社の例で説明します。",
+    date: "2026.12.26",
+  },
   {
     slug: "zoka-unten-shikin",
     category: "money",
@@ -51,7 +76,7 @@ export const COLUMNS: Column[] = [
     description:
       "電話番で作業が止まる、請求書や経費精算が月末に溜まる、勤怠の集計が大変。少人数の会社や組織でよくある悩みごとに、電話代行・AI電話、会計ソフト、勤怠管理などのAI・クラウドサービスで仕事を減らす方法を整理します。",
     date: "2026.11.08",
-    updated: "2026.11.09",
+    updated: "2026.12.26",
   },
   {
     slug: "shikin-chotatsu",

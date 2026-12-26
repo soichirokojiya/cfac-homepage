@@ -324,7 +324,7 @@ section[id] { scroll-margin-top: 80px; }
 @media (max-width: 640px) {
   .cf-table.fit table { min-width: 0; font-size: 13px; line-height: 1.7; }
   .cf-table.fit th, .cf-table.fit td { padding: 12px 8px 12px 0; }
-  .cf-table.fit tbody th { min-width: 0; }
+  .cf-table.fit tbody th { min-width: 5em; }
   .cf-table.fit .nw, .cf-table.fit td b { white-space: nowrap; }
 }
 
@@ -343,6 +343,11 @@ section[id] { scroll-margin-top: 80px; }
 .cf-summary { padding: 24px 28px; background: var(--soft); border-radius: 16px; font-weight: 700; line-height: 2; }
 .cf-summary + .cf-list { margin-top: 24px; }
 .cf-formula { margin-top: 24px; padding: 18px 24px; border-left: 3px solid var(--ink); background: var(--soft); font-weight: 700; }
+.cf-quote { margin-top: 20px; padding: 18px 24px; background: var(--soft); border-radius: 12px; font-size: 15px; line-height: 1.95; }
+.cf-article .cf-quote + p, .cf-article .cf-formula + p { margin-top: 1.4em; }
+.cf-list.num { counter-reset: n; }
+.cf-list.num li { counter-increment: n; padding-left: 34px; }
+.cf-list.num li::before { content: counter(n); left: 0; top: 14px; width: auto; height: auto; border-radius: 0; background: none; box-shadow: none; font-family: var(--display); font-weight: 600; }
 .cf-guide { margin-top: 48px; padding: 26px 28px; border: 1px solid var(--ink); border-radius: 16px; }
 .cf-guide > b { font-size: 17px; color: var(--ink); background: none; }
 .cf-guide > p { margin-top: 10px; }

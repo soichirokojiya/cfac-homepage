@@ -1,7 +1,7 @@
 """コラムのアイキャッチ(1200x630)を作る。
 
 TOP と同じトーン: 白地・( Column )・黒ピル・太字の和文・サービス色の丸。
-右側の丸の並べ方はカテゴリごとに変える(お金=積み上がるコイン / 人間関係=重なる輪 / 組織=整列したチーム)。
+右側の丸の並べ方はカテゴリごとに変える(お金=積み上がるコイン / 人間関係=重なる輪 / 組織=整列したチーム / AI=散らばりが一列にそろう)。
 
 使い方 (playwright が入った python で):
   python3 -I scripts/eyecatch/make.py <cfac-homepage のパス>
@@ -28,9 +28,28 @@ CATEGORY = {
     "money": "お金の悩み",
     "relationships": "人間関係の悩み",
     "organization": "会社組織運営の悩み",
+    "ai": "AI・業務改善",
 }
 
 ARTICLES = [
+    {
+        "slug": "kaigi-rokuon",
+        "category": "ai",
+        "title": ["会議の録音は", "無断でもいい？"],
+        "sub": "許可の取り方とAI議事録の作り方",
+    },
+    {
+        "slug": "ai-hajimekata",
+        "category": "ai",
+        "title": ["中小企業の", "AI導入は何から", "始める？"],
+        "sub": "最初の仕事の選び方と社員への教え方",
+    },
+    {
+        "slug": "teiansho-ai",
+        "category": "ai",
+        "title": ["提案書を", "AIで作る手順"],
+        "sub": "渡すメモの書き方と、人が直すところ",
+    },
     {
         "slug": "zoka-unten-shikin",
         "category": "money",
@@ -77,6 +96,13 @@ def motif(category: str) -> str:
         for x, y, r, col in [(80, 120, 18, INK), (390, 140, 26, LIME), (110, 520, 22, SKY), (380, 530, 16, INK), (250, 90, 12, ORANGE)]:
             stroke = f' stroke="{INK}" stroke-width="3"' if col == LIME else ""
             c.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{col}"{stroke}/>')
+    elif category == "ai":
+        # 散らばった丸が、まんなかの大きな丸を通って一列にそろう(仕事が片づく)
+        for x, y, r, col in [(60, 90, 20, SKY), (150, 60, 12, INK), (110, 170, 28, PURPLE), (40, 230, 12, ORANGE), (200, 130, 18, YELLOW), (300, 80, 24, PINK), (390, 150, 14, INK), (330, 180, 10, GREEN)]:
+            c.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{col}"/>')
+        c.append(f'<circle cx="220" cy="335" r="108" fill="{LIME}" stroke="{INK}" stroke-width="3"/>')
+        for i in range(5):
+            c.append(f'<circle cx="{60 + i * 80}" cy="520" r="30" fill="{INK if i % 2 == 0 else BLUE}"/>')
     else:
         # 整列したチーム。いくつかは役割の色、1つだけ抜けている(手が回らない)
         colors = {

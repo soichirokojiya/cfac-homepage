@@ -6,7 +6,7 @@ import { COLUMNS, COLUMN_CATEGORIES, SITE_URL, eyecatch } from "../../content/co
 export const metadata: Metadata = {
   title: "コラム | Common Future & Co. 株式会社",
   description:
-    "お金の悩み、人間関係の悩み、会社組織運営の悩み。Common Future & Co. が、暮らしと仕事の悩みを解決するためのヒントを、悩みごとにまとめたコラムです。",
+    "お金の悩み、人間関係の悩み、会社組織運営の悩み、AIを使った業務改善。Common Future & Co. が、暮らしと仕事の悩みを解決するためのヒントを、悩みごとにまとめたコラムです。",
   alternates: { canonical: `${SITE_URL}/column` },
 };
 
@@ -19,7 +19,7 @@ export default function ColumnIndex() {
           <Label>Column</Label>
           <h1>悩みから考えるコラム</h1>
           <p>
-            お金の悩み、人間関係の悩み、会社組織運営の悩み。
+            お金の悩み、人間関係の悩み、会社組織運営の悩み、AIを使った業務改善。
             <br />
             ひとりで抱えがちな悩みを、解決の手がかりと、役に立つサービスへつなぎます。
           </p>
