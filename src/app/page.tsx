@@ -77,9 +77,9 @@ const DOMAINS = [
   "socochi.com",
 ];
 
-const COMPANY: { label: string; value: string; href?: string; linkText?: string; after?: string }[] = [
+const COMPANY: { label: string; value: string; href?: string; linkText?: string; after?: string; note?: string }[] = [
   { label: "会社名", value: "Common Future & Co. 株式会社" },
-  { label: "代表者", value: "代表取締役 ", linkText: "糀屋総一朗", href: "https://souichirou.org/" },
+  { label: "代表者", value: "代表取締役 ", linkText: "糀屋総一朗", href: "https://souichirou.org/", note: "https://note.com/komehanaya" },
   { label: "法人番号", value: "9011001105902" },
   { label: "設立", value: "2015年10月5日" },
   { label: "資本金", value: "3,520万円" },
@@ -325,7 +325,7 @@ export default function Home() {
             <p className="cf-about-lead">人間関係の悩み、お金の悩み、会社・組織運営の悩みなど、人々の悩みをネットサービスで解決することを主眼に、AIを使ったプロダクトを開発・運営している会社です。困っている人が正しい情報や相談先にたどり着きにくい領域で、比較サイト・データベース・AIサービスを企画から運営まで一貫して手がけています。</p>
             <dl className="cf-facts">
               {COMPANY.map((c) => (
-                <div key={c.label}><dt>{c.label}</dt><dd>{c.value}{c.href && (c.href.startsWith("/") ? <a href={c.href}>{c.linkText}</a> : <a href={c.href} target="_blank" rel="noopener noreferrer">{c.linkText}</a>)}{c.after}</dd></div>
+                <div key={c.label}><dt>{c.label}</dt><dd>{c.value}{c.href && (c.href.startsWith("/") ? <a href={c.href}>{c.linkText}</a> : <a href={c.href} target="_blank" rel="noopener noreferrer">{c.linkText}</a>)}{c.after}{c.note && <>（<a href={c.note} target="_blank" rel="noopener noreferrer" aria-label="糀屋総一朗のnote(新しいタブで開く)">note</a>）</>}</dd></div>
               ))}
             </dl>
           </div>
