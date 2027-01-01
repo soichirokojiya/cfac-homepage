@@ -286,8 +286,11 @@ export default function Home() {
             <p className="cf-about-lead">企画、経理、分析など、仕事ごとに担当のAIエージェントがいる会社を作りませんか。スマホから仕事を頼み、途中の確認や承認もできます。どんな様子かは、動物のエージェントたちが働く見学用のオフィスでご覧いただけます（動きは見本です）。</p>
             <ul className="cf-works">
               <Reveal as="li">
-                <a href="https://localtourism-honsha.vercel.app/" target="_blank" rel="noopener" aria-label="エージェントのオフィスを見学する(新しいタブで開く)">
-                  <span className="cf-works-img"><Image src="/works/agent-office.webp" alt="動物のエージェントたちが机やテーブルで働くオフィスの画面" fill unoptimized sizes="(max-width: 900px) 100vw, 40vw" /></span>
+                <span className="cf-works-img cf-office">
+                  <Image src="/works/agent-office.webp" alt="" fill unoptimized sizes="(max-width: 900px) 100vw, 40vw" />
+                  <iframe src="https://localtourism-honsha.vercel.app/?embed=1" title="動物のエージェントたちが働く見学用のオフィス" loading="lazy" />
+                </span>
+                <a href="https://localtourism-honsha.vercel.app/" target="_blank" rel="noopener" aria-label="エージェントのオフィスを大きな画面で見学する(新しいタブで開く)">
                   <span className="cf-works-head"><b>オフィスを見学する</b><span className="cf-pill">見本</span></span>
                 </a>
               </Reveal>
