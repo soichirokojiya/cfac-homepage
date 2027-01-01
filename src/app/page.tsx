@@ -276,6 +276,32 @@ export default function Home() {
           </div>
         </section>
 
+        {/* agents: AIエージェントが働く会社づくりの案内 */}
+        <section id="agents" className="cf-split cf-sec">
+          <div className="cf-side">
+            <Label>AI Agents</Label>
+            <p className="cf-side-note">AIエージェントが働く会社づくり</p>
+          </div>
+          <div>
+            <p className="cf-about-lead">企画、経理、分析など、仕事ごとに担当のAIエージェントがいる会社を作りませんか。スマホから仕事を頼み、途中の確認や承認もできます。どんな様子かは、動物のエージェントたちが働く見学用のオフィスでご覧いただけます（動きは見本です）。</p>
+            <ul className="cf-works">
+              <Reveal as="li">
+                <a href="https://localtourism-honsha.vercel.app/" target="_blank" rel="noopener" aria-label="エージェントのオフィスを見学する(新しいタブで開く)">
+                  <span className="cf-works-img"><Image src="/works/agent-office.webp" alt="動物のエージェントたちが机やテーブルで働くオフィスの画面" fill unoptimized sizes="(max-width: 900px) 100vw, 40vw" /></span>
+                  <span className="cf-works-head"><b>オフィスを見学する</b><span className="cf-pill">見本</span></span>
+                </a>
+              </Reveal>
+              <Reveal as="li" className="cf-agents-ask">
+                <p>自社にもこんなエージェントがいる会社を作りたい方は、メールでお問い合わせください。任せたい仕事が決まっていない段階でもかまいません。</p>
+                <a className="cf-mail" href="mailto:info@cfac.co.jp?subject=%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%AE%E3%81%84%E3%82%8B%E4%BC%9A%E7%A4%BE%E3%81%A5%E3%81%8F%E3%82%8A%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87">
+                  <span className="cf-more-dot" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
+                  問い合わせる
+                </a>
+              </Reveal>
+            </ul>
+          </div>
+        </section>
+
         {/* column: 悩み別のコラム */}
         <section id="column" className="cf-split cf-sec">
           <div className="cf-side">
